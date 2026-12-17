@@ -196,6 +196,9 @@ section{background:none!important}
     <div class="card">
       <h3>Rian S. Cat-awan</h3>
       <p>Zone 4, Sankanan, Manolo Fortich, Bukidnon</p>
+        <p>catawanrian054@gmail.com</p>
+          <p>09487993135</p>
+
       <div class="socials">
         <a href="https://github.com/RianCatawan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
         <a href="https://www.linkedin.com/in/rian-cat-awan-054039318/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -218,7 +221,7 @@ section{background:none!important}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
-const EMAIL = 'YOUR_EMAIL_HERE'; // Replace with your email address
+const EMAIL = 'catawanrian054@gmail.com'; // Replace with your email address
 const $ = id => document.getElementById(id);
 const menuBtn = $('menuBtn'), navLinks = $('navLinks');
 menuBtn.addEventListener('click', () => menuBtn.setAttribute('aria-expanded', String(navLinks.classList.toggle('open'))));
@@ -229,7 +232,7 @@ navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
 $('year').textContent = new Date().getFullYear();
 $('contactForm').addEventListener('submit', event => {
   event.preventDefault();
-  if (EMAIL === 'YOUR_EMAIL_HERE') { $('formNote').textContent = 'The contact email is not set up yet.'; return; }
+  if (EMAIL === 'catawanrian054@gmail.com') { $('formNote').textContent = 'The contact email is not set up yet.'; return; }
   const name = $('name').value.trim();
   const subject = encodeURIComponent('Portfolio inquiry from ' + name);
   const body = encodeURIComponent('From: ' + name + ' (' + $('email').value.trim() + ')\n\n' + $('message').value.trim());
